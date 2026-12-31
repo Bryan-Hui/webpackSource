@@ -1,0 +1,337 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 1`] = `
+Object {
+  "btn--info_is-disabled_1": "style_module_css-btn--info_is-disabled_1",
+  "btn-info_is-disabled": "style_module_css-btn-info_is-disabled",
+  "color-red": "--style_module_css-color-red",
+  "foo": "bar",
+  "foo_bar": "style_module_css-foo_bar",
+  "my-btn-info_is-disabled": "value",
+  "simple": "style_module_css-simple",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 2`] = `
+Object {
+  "btn--info_is-disabled_1": "DehCYa",
+  "btn-info_is-disabled": "js36Eu",
+  "color-red": "--S33ErN",
+  "foo": "bar",
+  "foo_bar": "_1GB0u9",
+  "my-btn-info_is-disabled": "value",
+  "simple": "_1V_WQw",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 3`] = `
+Object {
+  "btn--info_is-disabled_1": "DehCYa-btn--info_is-disabled_1",
+  "btn-info_is-disabled": "js36Eu-btn-info_is-disabled",
+  "color-red": "--S33ErN-color-red",
+  "foo": "bar",
+  "foo_bar": "_1GB0u9-foo_bar",
+  "my-btn-info_is-disabled": "value",
+  "simple": "_1V_WQw-simple",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 4`] = `
+Object {
+  "btn--info_is-disabled_1": "./style.module__btn--info_is-disabled_1",
+  "btn-info_is-disabled": "./style.module__btn-info_is-disabled",
+  "color-red": "--./style.module__color-red",
+  "foo": "bar",
+  "foo_bar": "./style.module__foo_bar",
+  "my-btn-info_is-disabled": "value",
+  "simple": "./style.module__simple",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 5`] = `
+Object {
+  "btn--info_is-disabled_1": "./style.module.css__btn--info_is-disabled_1",
+  "btn-info_is-disabled": "./style.module.css__btn-info_is-disabled",
+  "color-red": "--./style.module.css__color-red",
+  "foo": "bar",
+  "foo_bar": "./style.module.css__foo_bar",
+  "my-btn-info_is-disabled": "value",
+  "simple": "./style.module.css__simple",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 6`] = `
+Object {
+  "btn--info_is-disabled_1": "./style.module.css?q#f__btn--info_is-disabled_1",
+  "btn-info_is-disabled": "./style.module.css?q#f__btn-info_is-disabled",
+  "color-red": "--./style.module.css?q#f__color-red",
+  "foo": "bar",
+  "foo_bar": "./style.module.css?q#f__foo_bar",
+  "my-btn-info_is-disabled": "value",
+  "simple": "./style.module.css?q#f__simple",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 7`] = `
+Object {
+  "btn--info_is-disabled_1": "-style_module_css-66ccbbe4ce365e96ef13",
+  "btn-info_is-disabled": "-style_module_css-66ccbbe4ce365e96ef13",
+  "color-red": "---style_module_css-66ccbbe4ce365e96ef13",
+  "foo": "bar",
+  "foo_bar": "-style_module_css-66ccbbe4ce365e96ef13",
+  "my-btn-info_is-disabled": "value",
+  "simple": "-style_module_css-66ccbbe4ce365e96ef13",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 8`] = `
+Object {
+  "btn--info_is-disabled_1": "brpgfaarpxosrfby-btn--info_is-disabled_1",
+  "btn-info_is-disabled": "vkxiiddljndhabmv-btn-info_is-disabled",
+  "color-red": "--inhzkzcmkupxocra-color-red",
+  "foo": "bar",
+  "foo_bar": "hftjovnyqtayazjs-foo_bar",
+  "my-btn-info_is-disabled": "value",
+  "simple": "edtngnvlrabugxrk-simple",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 9`] = `
+Object {
+  "btn--info_is-disabled_1": "__btn--info_is-disabled_1",
+  "btn-info_is-disabled": "__btn-info_is-disabled",
+  "color-red": "--__color-red",
+  "foo": "bar",
+  "foo_bar": "__foo_bar",
+  "my-btn-info_is-disabled": "value",
+  "simple": "__simple",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 10`] = `
+Object {
+  "btn--info_is-disabled_1": "DehC-btn--info_is-disabled_1",
+  "btn-info_is-disabled": "js36-btn-info_is-disabled",
+  "color-red": "--S33E-color-red",
+  "foo": "bar",
+  "foo_bar": "_1GB0-foo_bar",
+  "my-btn-info_is-disabled": "value",
+  "simple": "_1V_W-simple",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 11`] = `
+Object {
+  "btn--info_is-disabled_1": "btn--info_is-disabled_1__DehCY",
+  "btn-info_is-disabled": "btn-info_is-disabled__js36E",
+  "color-red": "--color-red__S33Er",
+  "foo": "bar",
+  "foo_bar": "foo_bar__1GB0u",
+  "my-btn-info_is-disabled": "value",
+  "simple": "simple__1V/WQ",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 12`] = `
+Object {
+  "btn--info_is-disabled_1": "Zsy75M42-btn--info_is-disabled_1",
+  "btn-info_is-disabled": "Zsy75M42-btn-info_is-disabled",
+  "color-red": "--Zsy75M42-color-red",
+  "foo": "bar",
+  "foo_bar": "Zsy75M42-foo_bar",
+  "my-btn-info_is-disabled": "value",
+  "simple": "Zsy75M42-simple",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 13`] = `
+Object {
+  "btn--info_is-disabled_1": "btn--info_is-disabled_1__DehCY",
+  "btn-info_is-disabled": "btn-info_is-disabled__js36E",
+  "color-red": "--color-red__S33Er",
+  "foo": "bar",
+  "foo_bar": "foo_bar__1GB0u",
+  "my-btn-info_is-disabled": "value",
+  "simple": "simple__1V_WQ",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 14`] = `
+Object {
+  "btn--info_is-disabled_1": "_9510b54fb5f645662e28-btn--info_is-disabled_1",
+  "btn-info_is-disabled": "_9510b54fb5f645662e28-btn-info_is-disabled",
+  "color-red": "--_9510b54fb5f645662e28-color-red",
+  "foo": "bar",
+  "foo_bar": "_9510b54fb5f645662e28-foo_bar",
+  "my-btn-info_is-disabled": "value",
+  "simple": "_9510b54fb5f645662e28-simple",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 15`] = `
+Object {
+  "btn--info_is-disabled_1": "style_module_css-btn--info_is-disabled_1",
+  "btn-info_is-disabled": "style_module_css-btn-info_is-disabled",
+  "color-red": "--style_module_css-color-red",
+  "foo": "bar",
+  "foo_bar": "style_module_css-foo_bar",
+  "my-btn-info_is-disabled": "value",
+  "simple": "style_module_css-simple",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 16`] = `
+Object {
+  "btn--info_is-disabled_1": "DehCYa",
+  "btn-info_is-disabled": "js36Eu",
+  "color-red": "--S33ErN",
+  "foo": "bar",
+  "foo_bar": "_1GB0u9",
+  "my-btn-info_is-disabled": "value",
+  "simple": "_1V_WQw",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 17`] = `
+Object {
+  "btn--info_is-disabled_1": "DehCYa-btn--info_is-disabled_1",
+  "btn-info_is-disabled": "js36Eu-btn-info_is-disabled",
+  "color-red": "--S33ErN-color-red",
+  "foo": "bar",
+  "foo_bar": "_1GB0u9-foo_bar",
+  "my-btn-info_is-disabled": "value",
+  "simple": "_1V_WQw-simple",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 18`] = `
+Object {
+  "btn--info_is-disabled_1": "./style.module__btn--info_is-disabled_1",
+  "btn-info_is-disabled": "./style.module__btn-info_is-disabled",
+  "color-red": "--./style.module__color-red",
+  "foo": "bar",
+  "foo_bar": "./style.module__foo_bar",
+  "my-btn-info_is-disabled": "value",
+  "simple": "./style.module__simple",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 19`] = `
+Object {
+  "btn--info_is-disabled_1": "./style.module.css__btn--info_is-disabled_1",
+  "btn-info_is-disabled": "./style.module.css__btn-info_is-disabled",
+  "color-red": "--./style.module.css__color-red",
+  "foo": "bar",
+  "foo_bar": "./style.module.css__foo_bar",
+  "my-btn-info_is-disabled": "value",
+  "simple": "./style.module.css__simple",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 20`] = `
+Object {
+  "btn--info_is-disabled_1": "./style.module.css?q#f__btn--info_is-disabled_1",
+  "btn-info_is-disabled": "./style.module.css?q#f__btn-info_is-disabled",
+  "color-red": "--./style.module.css?q#f__color-red",
+  "foo": "bar",
+  "foo_bar": "./style.module.css?q#f__foo_bar",
+  "my-btn-info_is-disabled": "value",
+  "simple": "./style.module.css?q#f__simple",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 21`] = `
+Object {
+  "btn--info_is-disabled_1": "-style_module_css-66ccbbe4ce365e96ef13",
+  "btn-info_is-disabled": "-style_module_css-66ccbbe4ce365e96ef13",
+  "color-red": "---style_module_css-66ccbbe4ce365e96ef13",
+  "foo": "bar",
+  "foo_bar": "-style_module_css-66ccbbe4ce365e96ef13",
+  "my-btn-info_is-disabled": "value",
+  "simple": "-style_module_css-66ccbbe4ce365e96ef13",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 22`] = `
+Object {
+  "btn--info_is-disabled_1": "brpgfaarpxosrfby-btn--info_is-disabled_1",
+  "btn-info_is-disabled": "vkxiiddljndhabmv-btn-info_is-disabled",
+  "color-red": "--inhzkzcmkupxocra-color-red",
+  "foo": "bar",
+  "foo_bar": "hftjovnyqtayazjs-foo_bar",
+  "my-btn-info_is-disabled": "value",
+  "simple": "edtngnvlrabugxrk-simple",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 23`] = `
+Object {
+  "btn--info_is-disabled_1": "__btn--info_is-disabled_1",
+  "btn-info_is-disabled": "__btn-info_is-disabled",
+  "color-red": "--__color-red",
+  "foo": "bar",
+  "foo_bar": "__foo_bar",
+  "my-btn-info_is-disabled": "value",
+  "simple": "__simple",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 24`] = `
+Object {
+  "btn--info_is-disabled_1": "DehC-btn--info_is-disabled_1",
+  "btn-info_is-disabled": "js36-btn-info_is-disabled",
+  "color-red": "--S33E-color-red",
+  "foo": "bar",
+  "foo_bar": "_1GB0-foo_bar",
+  "my-btn-info_is-disabled": "value",
+  "simple": "_1V_W-simple",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 25`] = `
+Object {
+  "btn--info_is-disabled_1": "btn--info_is-disabled_1__DehCY",
+  "btn-info_is-disabled": "btn-info_is-disabled__js36E",
+  "color-red": "--color-red__S33Er",
+  "foo": "bar",
+  "foo_bar": "foo_bar__1GB0u",
+  "my-btn-info_is-disabled": "value",
+  "simple": "simple__1V/WQ",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 26`] = `
+Object {
+  "btn--info_is-disabled_1": "Zsy75M42-btn--info_is-disabled_1",
+  "btn-info_is-disabled": "Zsy75M42-btn-info_is-disabled",
+  "color-red": "--Zsy75M42-color-red",
+  "foo": "bar",
+  "foo_bar": "Zsy75M42-foo_bar",
+  "my-btn-info_is-disabled": "value",
+  "simple": "Zsy75M42-simple",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 27`] = `
+Object {
+  "btn--info_is-disabled_1": "btn--info_is-disabled_1__DehCY",
+  "btn-info_is-disabled": "btn-info_is-disabled__js36E",
+  "color-red": "--color-red__S33Er",
+  "foo": "bar",
+  "foo_bar": "foo_bar__1GB0u",
+  "my-btn-info_is-disabled": "value",
+  "simple": "simple__1V_WQ",
+}
+`;
+
+exports[`ConfigCacheTestCases css local-ident-name exported tests should have correct local ident for css export locals 28`] = `
+Object {
+  "btn--info_is-disabled_1": "_5614b0226bd2d583b8d6-btn--info_is-disabled_1",
+  "btn-info_is-disabled": "_5614b0226bd2d583b8d6-btn-info_is-disabled",
+  "color-red": "--_5614b0226bd2d583b8d6-color-red",
+  "foo": "bar",
+  "foo_bar": "_5614b0226bd2d583b8d6-foo_bar",
+  "my-btn-info_is-disabled": "value",
+  "simple": "_5614b0226bd2d583b8d6-simple",
+}
+`;

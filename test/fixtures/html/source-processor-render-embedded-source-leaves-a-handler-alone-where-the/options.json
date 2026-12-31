@@ -1,0 +1,18 @@
+[
+	{
+		"mode": "minify",
+		"renderEmbeddedSource": "decline",
+		"behavior": true
+	},
+	{
+		"mode": "minify",
+		"renderEmbeddedSource": "offers"
+	},
+	{
+		"mode": "minify"
+	},
+	{
+		"mode": "minify",
+		"renderEmbeddedSource": "as-written"
+	}
+]

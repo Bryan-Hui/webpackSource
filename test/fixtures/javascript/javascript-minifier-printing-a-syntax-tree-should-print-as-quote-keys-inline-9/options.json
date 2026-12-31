@@ -1,0 +1,12 @@
+[
+	{
+		"mode": "minify",
+		"inlinesNames": true,
+		"source": "in.js"
+	},
+	{
+		"mode": "minify",
+		"inlinesNames": true,
+		"map": true
+	}
+]

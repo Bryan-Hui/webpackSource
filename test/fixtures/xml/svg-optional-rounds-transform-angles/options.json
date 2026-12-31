@@ -1,0 +1,22 @@
+[
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"shortenSvgNumbers": true,
+		"convertSvgTransforms": true,
+		"svgAnglePrecision": 1
+	},
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"shortenSvgNumbers": true,
+		"convertSvgTransforms": true,
+		"svgAnglePrecision": 1.5
+	},
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"shortenSvgNumbers": true,
+		"convertSvgTransforms": true
+	}
+]

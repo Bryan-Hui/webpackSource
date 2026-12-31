@@ -1,0 +1,13 @@
+[
+	{
+		"options": {
+			"fragmentContext": "script",
+			"scripting": true
+		}
+	},
+	{
+		"options": {
+			"fragmentContext": "script"
+		}
+	}
+]

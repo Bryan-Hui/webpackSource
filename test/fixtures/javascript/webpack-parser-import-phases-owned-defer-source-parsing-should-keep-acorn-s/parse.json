@@ -1,0 +1,23 @@
+[
+	{
+		"entry": "parse",
+		"options": {
+			"sourceType": "module",
+			"importPhases": true
+		}
+	},
+	{
+		"entry": "parse",
+		"options": {
+			"sourceType": "script",
+			"importPhases": true
+		}
+	},
+	{
+		"entry": "parse",
+		"options": {
+			"sourceType": "module",
+			"importPhases": false
+		}
+	}
+]

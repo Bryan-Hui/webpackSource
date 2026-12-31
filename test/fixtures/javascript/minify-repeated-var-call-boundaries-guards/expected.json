@@ -1,0 +1,10 @@
+[
+	{
+		"relation": "idempotence",
+		"contains": "rename-only:",
+		"presets": [
+			"default"
+		],
+		"why": "Compressing the repeated calls changes source frequencies, so the next mangling pass exchanges the retained callee parameters."
+	}
+]

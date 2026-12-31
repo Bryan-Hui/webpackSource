@@ -1,0 +1,11 @@
+[
+	{
+		"mode": "minify",
+		"environment": {
+			"browsers": [
+				"safari 12"
+			]
+		},
+		"behavior": true
+	}
+]

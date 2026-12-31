@@ -1,0 +1,9 @@
+[
+	{
+		"mode": "minify",
+		"mangle": true,
+		"format": {
+			"comments": false
+		}
+	}
+]

@@ -1,0 +1,15 @@
+[
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"removeSvgXlink": true,
+		"removeUnusedSvgNamespaces": true
+	},
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"removeSvgXlink": true,
+		"removeUnusedSvgNamespaces": true,
+		"removeSvgTitles": true
+	}
+]

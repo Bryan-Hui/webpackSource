@@ -1,0 +1,16 @@
+[
+  {
+    "mode": "minify",
+    "compress": {
+      "toplevel": true
+    },
+    "mangle": false,
+    "behavior": true,
+    "maxGzip": 216
+  },
+  {
+    "mode": "minify",
+    "compress": {},
+    "mangle": false
+  }
+]

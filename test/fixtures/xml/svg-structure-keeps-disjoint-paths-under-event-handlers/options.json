@@ -1,0 +1,13 @@
+[
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"mergeDisjointSvgPaths": true
+	},
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"mergeDisjointSvgPaths": true,
+		"shortenSvgPathData": true
+	}
+]

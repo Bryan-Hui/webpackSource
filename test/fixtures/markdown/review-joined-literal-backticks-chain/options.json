@@ -1,0 +1,58 @@
+[
+	{
+		"mode": "beautify",
+		"behavior": true
+	},
+	{
+		"mode": "minify",
+		"behavior": true
+	},
+	{
+		"mode": "beautify",
+		"visit": {
+			"types": [
+				"Emphasis"
+			],
+			"exit": false,
+			"at": [
+				{
+					"type": "Emphasis",
+					"do": "remove"
+				}
+			]
+		}
+	},
+	{
+		"mode": "minify",
+		"visit": {
+			"types": [
+				"Emphasis"
+			],
+			"exit": false,
+			"at": [
+				{
+					"type": "Emphasis",
+					"do": "remove"
+				}
+			]
+		}
+	},
+	{
+		"mode": "copy",
+		"visit": {
+			"types": [
+				"Emphasis"
+			],
+			"exit": false,
+			"at": [
+				{
+					"type": "Emphasis",
+					"do": "replaceText",
+					"args": [
+						""
+					]
+				}
+			]
+		}
+	}
+]

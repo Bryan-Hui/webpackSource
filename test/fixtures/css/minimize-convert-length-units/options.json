@@ -1,0 +1,7 @@
+[
+	{
+		"mode": "minify",
+		"convertLengthUnits": true,
+		"behavior": true
+	}
+]

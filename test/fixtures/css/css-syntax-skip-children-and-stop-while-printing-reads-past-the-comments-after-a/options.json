@@ -1,0 +1,31 @@
+[
+	{
+		"mode": "minify",
+		"visit": {
+			"types": [
+				"Comment"
+			],
+			"exit": false,
+			"at": [
+				{
+					"type": "Comment",
+					"do": "stop"
+				}
+			]
+		}
+	},
+	{
+		"visit": {
+			"types": [
+				"Comment"
+			],
+			"exit": false,
+			"at": [
+				{
+					"type": "Comment",
+					"do": "stop"
+				}
+			]
+		}
+	}
+]

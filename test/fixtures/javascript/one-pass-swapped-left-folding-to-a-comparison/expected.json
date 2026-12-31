@@ -1,0 +1,10 @@
+[
+	{
+		"relation": "second pass",
+		"contains": "o){o.v===\"phrase // with a quote\"&&console.log(\"matched\")}({",
+		"presets": [
+			"default"
+		],
+		"why": "known bug: the one pass leaves code a second compressing pass of its output still folds"
+	}
+]

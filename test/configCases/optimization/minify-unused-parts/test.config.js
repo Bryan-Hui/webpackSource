@@ -1,0 +1,20 @@
+"use strict";
+
+const fs = require("fs");
+const path = require("path");
+
+module.exports = {
+	afterExecute(options) {
+		const code = fs.readFileSync(
+			path.join(options.output.path, "bundle0.js"),
+			"utf8"
+		);
+		expect(code).toContain("var{x:left}={x:1,y:2},[,kept,last]=[3,4,5]");
+		expect(code).toContain("var{a,b,...others}=o");
+		expect(code).toContain("expect(note(8))");
+		expect(code).toContain("expect([7,void 0])");
+		expect(code).toContain("function unreadRest(first){return first}");
+		expect(code).toContain("expect(note(`spread`))");
+		expect(code).toContain("expect((note(`extra`),1))");
+	}
+};

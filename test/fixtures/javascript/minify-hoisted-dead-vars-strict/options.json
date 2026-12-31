@@ -1,0 +1,12 @@
+[
+  {
+    "compress": {
+      "defaults": false,
+      "dead_code": true
+    },
+    "mangle": false,
+    "mode": "minify",
+    "behavior": true,
+    "maxGzip": 73
+  }
+]

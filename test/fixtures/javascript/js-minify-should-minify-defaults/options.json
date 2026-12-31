@@ -1,0 +1,45 @@
+[
+	{
+		"mode": "minify",
+		"mangle": true,
+		"format": {
+			"comments": false
+		}
+	},
+	{
+		"mode": "minify",
+		"mangle": true
+	},
+	{
+		"mode": "minify",
+		"format": {
+			"comments": "all"
+		},
+		"mangle": true
+	},
+	{
+		"mode": "minify",
+		"compress": false,
+		"format": {
+			"comments": false
+		}
+	},
+	{
+		"mode": "minify",
+		"mangle": false,
+		"format": {
+			"comments": false
+		}
+	},
+	{
+		"mode": "minify",
+		"mangle": {
+			"reserved": [
+				"value"
+			]
+		},
+		"format": {
+			"comments": false
+		}
+	}
+]

@@ -1,0 +1,18 @@
+[
+	{
+		"mode": "minify",
+		"compress": {
+			"toplevel": false
+		},
+		"mangle": {
+			"toplevel": false
+		}
+	},
+	{
+		"mode": "minify",
+		"compress": {},
+		"mangle": true,
+		"sourceType": "module",
+		"module": true
+	}
+]

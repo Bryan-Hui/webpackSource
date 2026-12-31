@@ -1,0 +1,88 @@
+[
+	{
+		"mode": "minify",
+		"environment": {
+			"browsers": [
+				"chrome 40"
+			]
+		}
+	},
+	{
+		"mode": "minify"
+	},
+	{
+		"mode": "minify",
+		"recurseBlocks": false
+	},
+	{
+		"visit": {
+			"types": [
+				"QualifiedRule",
+				"Declaration"
+			],
+			"exit": false,
+			"at": [
+				{
+					"type": "QualifiedRule",
+					"do": "skipChildren"
+				}
+			]
+		}
+	},
+	{
+		"mode": "minify",
+		"visit": {
+			"types": [
+				"Declaration"
+			],
+			"fields": [
+				"source"
+			],
+			"exit": false,
+			"at": [
+				{
+					"type": "Declaration",
+					"do": "insert",
+					"args": [
+						"before",
+						"x:1"
+					]
+				}
+			]
+		}
+	},
+	{
+		"mode": "minify",
+		"visit": {
+			"types": [
+				"QualifiedRule"
+			],
+			"exit": false,
+			"at": [
+				{
+					"type": "QualifiedRule",
+					"on": "exit",
+					"do": "remove"
+				}
+			]
+		}
+	},
+	{
+		"visit": {
+			"types": [
+				"Declaration",
+				"QualifiedRule"
+			],
+			"fields": [
+				"source"
+			],
+			"exit": false,
+			"at": [
+				{
+					"type": "QualifiedRule",
+					"do": "skipChildren"
+				}
+			]
+		}
+	}
+]

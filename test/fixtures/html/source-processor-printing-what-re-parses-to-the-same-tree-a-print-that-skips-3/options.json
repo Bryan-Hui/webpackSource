@@ -1,0 +1,13 @@
+[
+	{
+		"xml": true,
+		"mode": "minify",
+		"visit": {
+			"fixture": "skipRoot"
+		}
+	},
+	{
+		"xml": true,
+		"visit": true
+	}
+]

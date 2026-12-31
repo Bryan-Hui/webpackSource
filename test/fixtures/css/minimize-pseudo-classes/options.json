@@ -1,0 +1,8 @@
+[
+	{
+		"mode": "minify",
+		"pseudoClasses": {
+			"focus-visible": "focus-visible"
+		}
+	}
+]

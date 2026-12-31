@@ -1,0 +1,29 @@
+[
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"shortenSvgNumbers": true,
+		"shortenSvgPathData": true,
+		"applySvgTransforms": true
+	},
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"shortenSvgNumbers": true,
+		"shortenSvgPathData": true,
+		"applySvgTransforms": true,
+		"svgPrecision": 1
+	},
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"shortenSvgNumbers": true,
+		"applySvgTransforms": true
+	},
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"shortenSvgPathData": true,
+		"applySvgTransforms": true
+	}
+]

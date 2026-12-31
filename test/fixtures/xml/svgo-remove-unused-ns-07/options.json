@@ -1,0 +1,7 @@
+[
+	{
+		"mode": "minify",
+		"removeSvgEditorData": true,
+		"removeUnusedSvgNamespaces": true
+	}
+]

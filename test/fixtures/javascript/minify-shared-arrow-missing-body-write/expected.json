@@ -1,0 +1,18 @@
+[
+	{
+		"relation": "idempotence",
+		"contains": "rename-only:",
+		"presets": [
+			"default"
+		],
+		"why": "Compression changes identifier frequencies; another mangling pass chooses different names while preserving all other tokens."
+	},
+	{
+		"relation": "second pass",
+		"contains": ",l=(e,l,n)=>e;globalThis.result=[l((e.push(\"a\"),\"a\")),l((e.push(\"b\"),\"",
+		"presets": [
+			"default"
+		],
+		"why": "known bug: the one pass leaves code a second compressing pass of its output still folds"
+	}
+]

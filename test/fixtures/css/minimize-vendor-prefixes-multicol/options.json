@@ -1,0 +1,11 @@
+[
+	{
+		"mode": "minify",
+		"environment": {
+			"browsers": [
+				"firefox 51"
+			]
+		},
+		"behavior": true
+	}
+]

@@ -1,0 +1,12 @@
+[
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"shortenSvgColors": true,
+		"shortenSvgPathData": true,
+		"convertSvgShapes": true,
+		"cleanupSvgStructure": true,
+		"sortAttributes": true,
+		"renderEmbeddedSource": "builtin"
+	}
+]

@@ -1,0 +1,16 @@
+[
+	{
+		"mode": "minify",
+		"renderEmbeddedSource": {
+			"name": "answers",
+			"options": {
+				"html/srcdoc": "<p>b"
+			}
+		}
+	},
+	{
+		"mode": "minify",
+		"renderEmbeddedSource": "offers",
+		"print": "processAsync"
+	}
+]

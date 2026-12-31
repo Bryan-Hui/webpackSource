@@ -1,0 +1,17 @@
+[
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"shortenSvgNumbers": true,
+		"shortenSvgPathData": true,
+		"convertSvgCurvesToArcs": "loose"
+	},
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"shortenSvgNumbers": true,
+		"shortenSvgPathData": true,
+		"convertSvgCurvesToArcs": "loose",
+		"svgPrecision": 0
+	}
+]

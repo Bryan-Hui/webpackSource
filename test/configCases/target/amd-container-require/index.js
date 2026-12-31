@@ -1,0 +1,11 @@
+it("should run", function() {});
+
+it("should name require", function() {
+	var fs = nodeRequire("fs");
+	var source = fs.readFileSync(__filename, "utf-8");
+
+	// a minimizer drops the quotes and spaces it can
+	expect(source).toMatch(
+		/window(?:\.clientContainer|\[["'`]clientContainer["'`]\])\.require\(\s*\[[^\]]*\]\s*,\s*(?:function\s*)?\(/
+	);
+});

@@ -1,0 +1,13 @@
+[
+  {
+    "compress": {
+      "defaults": false,
+      "comparisons": true,
+      "unsafe_comps": false
+    },
+    "mangle": false,
+    "mode": "minify",
+    "behavior": true,
+    "maxGzip": 114
+  }
+]

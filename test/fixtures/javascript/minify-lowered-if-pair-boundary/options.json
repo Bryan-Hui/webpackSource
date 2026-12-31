@@ -1,0 +1,25 @@
+[
+  {
+    "compress": {
+      "defaults": true,
+      "booleans": true,
+      "conditionals": true,
+      "evaluate": true,
+      "passes": 2,
+      "side_effects": true
+    },
+    "mangle": false,
+    "mode": "minify",
+    "behavior": true
+  },
+  {
+    "mode": "minify",
+    "compress": {
+      "defaults": true,
+      "passes": 10
+    },
+    "mangle": false,
+    "behavior": true,
+    "maxGzip": 37
+  }
+]

@@ -1,0 +1,13 @@
+[
+	{
+		"mode": "minify",
+		"compress": {
+			"defaults": true,
+			"toplevel": true,
+			"passes": 10
+		},
+		"mangle": false,
+		"behavior": true,
+		"maxGzip": 123
+	}
+]

@@ -1,0 +1,12 @@
+[
+	{
+		"mode": "minify",
+		"environment": {
+			"browsers": [
+				"chrome 50"
+			]
+		},
+		"declareCharset": true,
+		"behavior": true
+	}
+]

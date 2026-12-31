@@ -1,0 +1,31 @@
+[
+	{
+		"relation": "behavior",
+		"contains": "toMatch \"() => \\\"café\\\"\"",
+		"why": "the fixture logs a function's source text, which `format.asciiOnly` rewrites by contract"
+	},
+	{
+		"relation": "behavior",
+		"contains": "toMatch \"() => \\\"café\\\"\"",
+		"presets": [
+			"format"
+		],
+		"why": "the fixture logs a function's source text, which the printer writes as its own"
+	},
+	{
+		"relation": "idempotence",
+		"contains": "rename-only",
+		"presets": [
+			"default"
+		],
+		"why": "known bug: the mangler ranks the characters it names from by how often the source holds them, counted before the one pass prints, so the code compressing rewrites or drops still counts: its output ranks them otherwise and a second pass renames"
+	},
+	{
+		"relation": "second pass",
+		"contains": "function e(){return 1}class n{}t(1).toBe(1),t(e.",
+		"presets": [
+			"default"
+		],
+		"why": "known bug: the one pass leaves code a second compressing pass of its output still folds"
+	}
+]

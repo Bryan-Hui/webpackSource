@@ -1,0 +1,9 @@
+[
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"cleanupSvgIds": true,
+		"removeSvgXlink": true,
+		"removeUnusedSvgNamespaces": true
+	}
+]

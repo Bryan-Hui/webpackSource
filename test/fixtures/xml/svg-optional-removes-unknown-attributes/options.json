@@ -1,0 +1,16 @@
+[
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"removeUnknownSvgAttributes": true
+	},
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"removeUnknownSvgAttributes": "unsafe"
+	},
+	{
+		"mode": "minify",
+		"collapseWhitespace": true
+	}
+]

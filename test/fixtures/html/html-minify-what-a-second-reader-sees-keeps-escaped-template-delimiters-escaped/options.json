@@ -1,0 +1,12 @@
+[
+	{
+		"print": "htmlMinify",
+		"renderEmbeddedSource": "as-written"
+	},
+	{
+		"print": "htmlMinify",
+		"renderEmbeddedSource": {
+			"fixture": "packsScripts"
+		}
+	}
+]

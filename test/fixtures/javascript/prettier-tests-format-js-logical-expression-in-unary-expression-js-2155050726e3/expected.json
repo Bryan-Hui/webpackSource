@@ -1,0 +1,10 @@
+[
+	{
+		"relation": "second pass",
+		"contains": "!octahedralAnteaterGenerator&&stellatedF",
+		"presets": [
+			"default"
+		],
+		"why": "known bug: an unread negation and logical expression produced by folding retains coercion or grouping that another pass removes"
+	}
+]

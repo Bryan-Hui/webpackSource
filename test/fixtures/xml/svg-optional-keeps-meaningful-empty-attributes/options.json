@@ -1,0 +1,7 @@
+[
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"removeEmptyAttributes": true
+	}
+]

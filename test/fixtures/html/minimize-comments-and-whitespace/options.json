@@ -1,0 +1,7 @@
+[
+	{
+		"mode": "minify",
+		"collapseWhitespace": "smart",
+		"behavior": true
+	}
+]

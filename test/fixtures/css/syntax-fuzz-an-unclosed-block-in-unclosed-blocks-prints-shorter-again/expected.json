@@ -1,0 +1,7 @@
+[
+	{
+		"relation": "agreement",
+		"contains": "css-tree unparsed -, tool nothing",
+		"why": "a statement opening no `{}` block is a parse error the spec drops; css-tree keeps it as raw text (§5.4.3)"
+	}
+]

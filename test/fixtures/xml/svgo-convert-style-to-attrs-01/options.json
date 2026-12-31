@@ -1,0 +1,8 @@
+[
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"cleanupSvgStructure": true,
+		"renderEmbeddedSource": "builtin"
+	}
+]

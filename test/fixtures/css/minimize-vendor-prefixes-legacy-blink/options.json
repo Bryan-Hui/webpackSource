@@ -1,0 +1,11 @@
+[
+	{
+		"mode": "minify",
+		"environment": {
+			"browsers": [
+				"chrome 41"
+			]
+		},
+		"behavior": true
+	}
+]

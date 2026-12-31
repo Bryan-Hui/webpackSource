@@ -1,0 +1,11 @@
+[
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"shortenSvgNumbers": true,
+		"shortenSvgPathData": true,
+		"sortAttributes": true,
+		"removeUnusedSvgNamespaces": true,
+		"renderEmbeddedSource": "builtin"
+	}
+]

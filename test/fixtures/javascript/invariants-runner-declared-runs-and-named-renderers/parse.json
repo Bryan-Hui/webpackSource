@@ -1,0 +1,26 @@
+[
+	{
+		"entry": "parse",
+		"options": {
+			"sourceType": "module"
+		},
+		"visit": true
+	},
+	{
+		"options": {
+			"sourceType": "script"
+		}
+	},
+	{
+		"entry": "tokenizer",
+		"options": {
+			"sourceType": "script"
+		}
+	},
+	{
+		"pos": 5,
+		"options": {
+			"sourceType": "script"
+		}
+	}
+]

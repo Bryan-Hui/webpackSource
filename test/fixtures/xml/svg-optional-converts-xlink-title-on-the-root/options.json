@@ -1,0 +1,7 @@
+[
+	{
+		"mode": "minify",
+		"removeSvgXlink": true,
+		"removeSvgDimensions": true
+	}
+]

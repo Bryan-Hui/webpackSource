@@ -1,0 +1,39 @@
+[
+	{
+		"compress": true,
+		"mangle": false,
+		"ecma": 2020,
+		"format": {
+			"comments": true,
+			"ecma": 2020
+		},
+		"mode": "minify",
+		"behavior": true
+	},
+	{
+		"mode": "minify",
+		"sourceType": "script",
+		"module": false,
+		"compress": {},
+		"mangle": false,
+		"format": {
+			"comments": {
+				"fixture": "everyComment"
+			}
+		},
+		"behavior": true
+	},
+	{
+		"mode": "minify",
+		"sourceType": "module",
+		"module": false,
+		"compress": {},
+		"mangle": false,
+		"format": {
+			"comments": {
+				"fixture": "everyComment"
+			}
+		},
+		"behavior": true
+	}
+]

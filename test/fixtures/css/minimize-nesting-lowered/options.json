@@ -1,0 +1,15 @@
+[
+	{
+		"mode": "minify",
+		"environment": {
+			"browsers": [
+				"chrome 100"
+			]
+		},
+		"transforms": {
+			"customMedia": true,
+			"customSelectors": true,
+			"rewriteDirSelector": true
+		}
+	}
+]

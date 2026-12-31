@@ -1,0 +1,25 @@
+[
+	{
+		"mode": "minify",
+		"sortAttributes": true,
+		"removeUnusedSvgNamespaces": true,
+		"collapseWhitespace": true,
+		"shortenSvgColors": true,
+		"removeEmptyElements": true,
+		"cleanupSvgStructure": true
+	},
+	{
+		"mode": "minify",
+		"collapseWhitespace": false,
+		"cleanupSvgStructure": true
+	},
+	{
+		"mode": "minify",
+		"sortAttributes": true,
+		"removeUnusedSvgNamespaces": true,
+		"collapseWhitespace": true,
+		"shortenSvgColors": true,
+		"cleanupSvgStructure": true,
+		"renderEmbeddedSource": "builtin"
+	}
+]

@@ -1,0 +1,10 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`warnings 1`] = `
+Array [
+  "export 'x' (imported as 'nestedA') was not found in './nested/a.js' (conflicting star exports from './b.js', './c.js')",
+  "export 'x' (imported as 'cycleC') was not found in './cycle/c.js' (conflicting star exports from './e.js', './d.js')",
+  "export 'x' (imported as 'dynamicA') was not found in './dynamic/a.js' (conflicting star exports from './b.js', '../nested/c.js')",
+  "export 'version' (imported as 'selfCore') was not found in './self/core.js' (conflicting star exports from './store.js', './utils.js')",
+]
+`;

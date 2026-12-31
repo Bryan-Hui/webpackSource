@@ -1,0 +1,12 @@
+[
+	{
+		"options": {
+			"sourceType": "commonjs"
+		}
+	},
+	{
+		"options": {
+			"sourceType": "event-handler"
+		}
+	}
+]

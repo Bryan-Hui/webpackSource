@@ -1,0 +1,42 @@
+[
+	{
+		"mode": "minify",
+		"compress": {
+			"defaults": false,
+			"collapse_vars": true,
+			"inline": true,
+			"pure_getters": "strict",
+			"reduce_vars": true,
+			"toplevel": true,
+			"unused": true
+		},
+		"mangle": false,
+		"behavior": true
+	},
+	{
+		"mode": "minify",
+		"compress": {
+			"toplevel": true
+		},
+		"mangle": true,
+		"behavior": true
+	},
+	{
+		"mode": "minify",
+		"compress": {
+			"toplevel": true,
+			"inline": false
+		},
+		"mangle": false,
+		"behavior": true
+	},
+	{
+		"mode": "minify",
+		"compress": {
+			"toplevel": true,
+			"unused": false
+		},
+		"mangle": false,
+		"behavior": true
+	}
+]

@@ -1,0 +1,43 @@
+[
+	{
+		"mode": "minify",
+		"renderEmbeddedSource": {
+			"name": "answers",
+			"options": {
+				"html/srcdoc": "<p a=\"b\">"
+			}
+		}
+	},
+	{
+		"mode": "minify",
+		"renderEmbeddedSource": "offers",
+		"print": "processAsync"
+	},
+	{
+		"mode": "minify",
+		"renderEmbeddedSource": {
+			"name": "answers",
+			"options": {
+				"html/srcdoc": "<p a='b'>"
+			}
+		}
+	},
+	{
+		"mode": "minify",
+		"renderEmbeddedSource": {
+			"name": "answers",
+			"options": {
+				"html/srcdoc": "<p a='b' c=\"d\">"
+			}
+		}
+	},
+	{
+		"mode": "minify",
+		"renderEmbeddedSource": {
+			"name": "answers",
+			"options": {
+				"html/srcdoc": "<p>b"
+			}
+		}
+	}
+]

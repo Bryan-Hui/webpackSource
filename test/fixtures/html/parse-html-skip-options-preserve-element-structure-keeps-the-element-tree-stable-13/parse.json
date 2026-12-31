@@ -1,0 +1,56 @@
+[
+	{
+		"options": {
+			"skip": {
+				"text": true
+			}
+		}
+	},
+	{
+		"options": {
+			"skip": {
+				"comments": true
+			}
+		}
+	},
+	{
+		"options": {
+			"skip": {
+				"doctype": true
+			}
+		}
+	},
+	{
+		"options": {
+			"skip": {
+				"text": true,
+				"comments": true
+			}
+		}
+	},
+	{
+		"options": {
+			"skip": {
+				"text": true,
+				"doctype": true
+			}
+		}
+	},
+	{
+		"options": {
+			"skip": {
+				"comments": true,
+				"doctype": true
+			}
+		}
+	},
+	{
+		"options": {
+			"skip": {
+				"text": true,
+				"comments": true,
+				"doctype": true
+			}
+		}
+	}
+]

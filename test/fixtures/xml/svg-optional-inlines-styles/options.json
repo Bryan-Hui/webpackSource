@@ -1,0 +1,13 @@
+[
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"inlineSvgStyles": true
+	},
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"inlineSvgStyles": true,
+		"cleanupSvgStructure": true
+	}
+]

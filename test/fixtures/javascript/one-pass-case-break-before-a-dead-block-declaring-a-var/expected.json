@@ -1,0 +1,10 @@
+[
+  {
+    "relation": "second pass",
+    "contains": "case 0:",
+    "presets": [
+      "default"
+    ],
+    "why": "known bug: a terminal break and dead var still block the first-pass switch fold. Reparsing removes the dead declaration and reduces the remaining case to a condition."
+  }
+]

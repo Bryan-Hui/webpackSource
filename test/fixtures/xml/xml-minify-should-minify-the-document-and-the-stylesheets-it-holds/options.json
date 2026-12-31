@@ -1,0 +1,19 @@
+[
+	{
+		"mode": "minify",
+		"renderEmbeddedSource": "builtin"
+	},
+	{
+		"mode": "minify",
+		"renderEmbeddedSource": {
+			"name": "builtin",
+			"options": {
+				"environment": {
+					"browsers": [
+						"chrome 50"
+					]
+				}
+			}
+		}
+	}
+]

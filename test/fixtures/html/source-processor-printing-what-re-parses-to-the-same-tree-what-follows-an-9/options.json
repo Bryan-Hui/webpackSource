@@ -1,0 +1,14 @@
+[
+	{
+		"mode": "beautify"
+	},
+	{
+		"mode": "minify",
+		"removeImpliedTags": "all",
+		"collapseWhitespace": "all",
+		"behavior": true
+	},
+	{
+		"mode": "minify"
+	}
+]

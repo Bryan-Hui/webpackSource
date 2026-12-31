@@ -1,0 +1,10 @@
+[
+	{
+		"relation": "idempotence",
+		"contains": "rename-only:",
+		"presets": [
+			"default"
+		],
+		"why": "The first pass combines nested return guards. Reading the changed fixed tokens again changes only mangled names."
+	}
+]

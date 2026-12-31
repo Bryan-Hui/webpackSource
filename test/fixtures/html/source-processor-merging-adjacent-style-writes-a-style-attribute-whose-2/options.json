@@ -1,0 +1,8 @@
+[
+	{
+		"mode": "minify",
+		"mergeStyles": true,
+		"renderEmbeddedSource": "builtin",
+		"behavior": true
+	}
+]

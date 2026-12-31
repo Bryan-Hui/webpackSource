@@ -1,0 +1,10 @@
+[
+	{
+		"relation": "second pass",
+		"contains": "    function(n){return n+String(n)}(\"a\"),function(n){return n*n}(3)),conso\n      -> \"aa\",9),console.log(function(n){try{return n+=1}finally{console.log(\"f",
+		"presets": [
+			"default"
+		],
+		"why": "known bug: the one pass leaves code a second compressing pass of its output still folds"
+	}
+]

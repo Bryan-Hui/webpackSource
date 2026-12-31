@@ -1,0 +1,11 @@
+[
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"removeUnknownSvgElements": true
+	},
+	{
+		"mode": "minify",
+		"collapseWhitespace": true
+	}
+]

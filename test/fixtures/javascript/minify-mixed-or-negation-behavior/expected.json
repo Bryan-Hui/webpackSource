@@ -1,0 +1,10 @@
+[
+	{
+		"relation": "idempotence",
+		"contains": "rename-only:",
+		"presets": [
+			"default"
+		],
+		"why": "Merging the nested conditions changes source frequencies, so the next mangling pass rotates the read helper and nested function parameter names."
+	}
+]

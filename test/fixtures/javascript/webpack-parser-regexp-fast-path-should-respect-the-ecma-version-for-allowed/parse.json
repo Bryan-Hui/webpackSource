@@ -1,0 +1,14 @@
+[
+	{
+		"entry": "parse",
+		"options": {
+			"ecmaVersion": 6
+		}
+	},
+	{
+		"entry": "parse",
+		"options": {
+			"ecmaVersion": 2018
+		}
+	}
+]

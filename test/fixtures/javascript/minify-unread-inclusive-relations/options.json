@@ -1,0 +1,77 @@
+[
+	{
+		"mode": "minify",
+		"compress": {
+			"passes": 2,
+			"ecma": 2020
+		},
+		"mangle": true,
+		"module": false,
+		"ecma": 2020,
+		"behavior": true
+	},
+	{
+		"mode": "minify",
+		"compress": {
+			"comparisons": false
+		},
+		"mangle": false,
+		"module": false
+	},
+	{
+		"mode": "minify",
+		"compress": {
+			"side_effects": false
+		},
+		"mangle": false,
+		"module": false
+	},
+	{
+		"mode": "minify",
+		"compress": {
+			"expression": true
+		},
+		"mangle": false,
+		"module": false
+	},
+	{
+		"mode": "minify",
+		"compress": false,
+		"mangle": false,
+		"module": false
+	},
+	{
+		"mode": "minify",
+		"compress": false,
+		"mangle": false
+	},
+	{
+		"mode": "minify",
+		"compress": {
+			"comparisons": false
+		},
+		"mangle": false
+	},
+	{
+		"mode": "minify",
+		"compress": {
+			"side_effects": false
+		},
+		"mangle": false
+	},
+	{
+		"mode": "minify",
+		"compress": {
+			"expression": true
+		},
+		"mangle": false
+	},
+	{
+		"mode": "minify",
+		"compress": {
+			"defaults": false,
+			"side_effects": true
+		},
+		"mangle": false
+	}
+]

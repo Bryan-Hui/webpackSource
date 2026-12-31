@@ -1,0 +1,85 @@
+[
+	{
+		"mode": "minify",
+		"renderEmbeddedSource": "offers"
+	},
+	{
+		"mode": "minify",
+		"renderEmbeddedSource": {
+			"name": "builtin",
+			"options": {
+				"svg": true
+			}
+		}
+	},
+	{
+		"mode": "minify",
+		"transforms": {
+			"comments": {
+				"regexp": "k\\d"
+			}
+		}
+	},
+	{
+		"print": "cssMinify",
+		"svg": true,
+		"renderEmbeddedSource": {
+			"name": "offers",
+			"async": true
+		}
+	},
+	{
+		"mode": "minify",
+		"visit": {
+			"types": [
+				"Declaration"
+			],
+			"fields": [
+				"name"
+			],
+			"exit": false,
+			"at": [
+				{
+					"type": "Declaration",
+					"name": "background",
+					"do": "replace",
+					"with": "color:red"
+				}
+			]
+		}
+	},
+	{
+		"recurseBlocks": false,
+		"visit": true
+	},
+	{
+		"skip": {
+			"types": [
+				"Whitespace"
+			]
+		},
+		"visit": {
+			"types": [
+				"QualifiedRule",
+				"Declaration",
+				"Function"
+			],
+			"fields": [
+				"name",
+				"value",
+				"index",
+				"parent",
+				"childCount",
+				"fieldCount:declarations",
+				"flag:important",
+				"sourceOf:block"
+			],
+			"at": [
+				{
+					"type": "Declaration",
+					"do": "skipChildren"
+				}
+			]
+		}
+	}
+]

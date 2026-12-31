@@ -1,0 +1,37 @@
+[
+	{
+		"mode": "minify",
+		"visit": {
+			"types": [
+				"SimpleBlock",
+				"Ident",
+				"Hash",
+				"Comment"
+			],
+			"exit": true,
+			"at": [
+				{
+					"type": "SimpleBlock",
+					"do": "skipChildren"
+				}
+			]
+		}
+	},
+	{
+		"visit": {
+			"types": [
+				"SimpleBlock",
+				"Ident",
+				"Hash",
+				"Comment"
+			],
+			"exit": true,
+			"at": [
+				{
+					"type": "SimpleBlock",
+					"do": "skipChildren"
+				}
+			]
+		}
+	}
+]

@@ -1,0 +1,12 @@
+[
+	{
+		"compress": {
+			"defaults": false,
+			"sequences": true
+		},
+		"mangle": false,
+		"mode": "minify",
+		"behavior": true,
+		"maxGzip": 55
+	}
+]

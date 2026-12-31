@@ -1,0 +1,14 @@
+[
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"removeSvgElements": {
+			"id": [
+				"remove"
+			],
+			"class": [
+				"drop"
+			]
+		}
+	}
+]

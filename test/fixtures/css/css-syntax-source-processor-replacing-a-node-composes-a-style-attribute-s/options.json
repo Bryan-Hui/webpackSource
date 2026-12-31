@@ -1,0 +1,41 @@
+[
+	{
+		"mode": "minify",
+		"as": "block-contents",
+		"visit": {
+			"types": [
+				"Declaration"
+			],
+			"fields": [
+				"name"
+			],
+			"exit": false,
+			"at": [
+				{
+					"type": "Declaration",
+					"name": "margin-top",
+					"do": "replace",
+					"with": "padding:0"
+				}
+			]
+		}
+	},
+	{
+		"mode": "minify",
+		"as": "block-contents",
+		"visit": {
+			"types": [
+				"Declaration"
+			],
+			"exit": false,
+			"at": [
+				{
+					"type": "Declaration",
+					"name": "margin-top",
+					"do": "replace",
+					"with": "padding:0"
+				}
+			]
+		}
+	}
+]

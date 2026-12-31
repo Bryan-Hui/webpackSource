@@ -1,0 +1,28 @@
+## tokenizes: tokens
+
+```
+`[0,1] template[1,2] ${[2,4] name[4,5] }[5,6] template[6,7] `[7,8] ;[8,9] end=9
+```
+
+## parses: tree
+
+```
+Program[0,9] sourceType="module"
+  body: ExpressionStatement[0,9]
+    expression: TemplateLiteral[0,8]
+      quasis[0]: TemplateElement[1,2] value={"raw":"a","cooked":"a"}
+      quasis[1]: TemplateElement[6,7] value={"raw":"c","cooked":"c"} tail
+      expressions: Identifier[4,5] name="b"
+```
+
+## prints {"mode":"beautify"}: code
+
+```
+`a${b}c`;
+```
+
+## prints {"mode":"minify","sourceType":"module","format":{"ecma":2020},"visit":{"types":["Identifier"],"exit":false,"at":[{"type":"Identifier","do":"remove"}]}}: visits
+
+```
+Identifier[4,5] !remove: javascript syntax: a TemplateLiteral keeps one more quasi than expressions; replace them one by one
+```

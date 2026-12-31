@@ -1,0 +1,7 @@
+[
+	{
+		"mode": "minify",
+		"sourceType": "event-handler",
+		"mangle": true
+	}
+]

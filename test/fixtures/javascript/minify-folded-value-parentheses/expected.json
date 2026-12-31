@@ -1,0 +1,10 @@
+[
+	{
+		"relation": "second pass",
+		"contains": "var e=-1;return n(\"array negative read inner\",function(e){re",
+		"presets": [
+			"default"
+		],
+		"why": "known bug: the one pass leaves code a second compressing pass of its output still folds"
+	}
+]

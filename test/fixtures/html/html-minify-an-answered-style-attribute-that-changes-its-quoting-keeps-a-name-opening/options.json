@@ -1,0 +1,12 @@
+[
+	{
+		"mode": "minify",
+		"renderEmbeddedSource": {
+			"name": "answers",
+			"options": {
+				"css/block-contents": "color:red"
+			}
+		},
+		"print": "processAsync"
+	}
+]

@@ -1,0 +1,50 @@
+[
+	{
+		"compress": {
+			"defaults": false,
+			"conditionals": true,
+			"if_return": true,
+			"sequences": true,
+			"side_effects": true,
+			"unsafe_undefined": true
+		},
+		"mangle": false,
+		"mode": "minify",
+		"behavior": true,
+		"maxGzip": 75
+	},
+	{
+		"mode": "minify",
+		"compress": {
+			"defaults": false,
+			"if_return": true
+		},
+		"mangle": false
+	},
+	{
+		"mode": "minify",
+		"compress": {
+			"defaults": false,
+			"conditionals": true
+		},
+		"mangle": false
+	},
+	{
+		"mode": "minify",
+		"compress": {
+			"defaults": false,
+			"conditionals": false,
+			"if_return": true
+		},
+		"mangle": false
+	},
+	{
+		"mode": "minify",
+		"compress": {
+			"defaults": false,
+			"conditionals": true,
+			"if_return": false
+		},
+		"mangle": false
+	}
+]

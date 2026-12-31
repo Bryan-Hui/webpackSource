@@ -1,0 +1,11 @@
+[
+	{
+		"mode": "minify",
+		"check": {
+			"fixture": "answered"
+		},
+		"renderEmbeddedSource": {
+			"fixture": "answerAll"
+		}
+	}
+]

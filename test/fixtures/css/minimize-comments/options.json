@@ -1,0 +1,11 @@
+[
+	{
+		"mode": "minify",
+		"transforms": {
+			"comments": {
+				"regexp": "keep:"
+			}
+		},
+		"behavior": true
+	}
+]

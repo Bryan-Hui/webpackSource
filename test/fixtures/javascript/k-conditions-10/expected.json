@@ -1,0 +1,10 @@
+[
+	{
+		"relation": "second pass",
+		"contains": "a(),b();if(x()||1)u&&v();if(x()||1)use(1);for(;;)x(),a(),b()",
+		"presets": [
+			"default"
+		],
+		"why": "known bug: the one pass leaves code a second compressing pass of its output still folds"
+	}
+]

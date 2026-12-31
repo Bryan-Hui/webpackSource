@@ -1,0 +1,13 @@
+[
+	{
+		"options": {
+			"sourceType": "auto",
+			"allowReturnOutsideFunction": true
+		}
+	},
+	{
+		"options": {
+			"sourceType": "auto"
+		}
+	}
+]

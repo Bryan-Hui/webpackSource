@@ -1,0 +1,35 @@
+{
+  "extends": "./tsconfig",
+  "compilerOptions": {
+    "strict": true,
+    "lib": ["es2017", "dom", "es2021.weakref", "es2022.error"],
+    "types": ["node", "jest"]
+  },
+  "include": [
+    "declarations.d.ts",
+    "declarations/**/*.ts",
+    "test/helpers/**/*.js",
+    "test/**/webpack.config.js",
+    "test/cases/**/*loader*.js",
+    "test/watchCases/**/*loader*.js",
+    "test/configCases/**/*loader*.js",
+    "test/hotCases/**/*loader*.js",
+    "test/*.size.js",
+    "test/unitCases/**/*.unittest.js",
+    "test/unitCases/**/*.nodetest.js",
+    "test/specCases/**/*.spectest.js",
+    "test/harness/**/*.js",
+    "test/*.leaktest.js",
+    "test/*.basictest.js",
+    "test/*.test.js",
+    "test/*.longtest.js",
+    "declarations.test.d.ts"
+  ],
+  "exclude": [
+    "test/js/**/*",
+    "test/helpers/buildDependencies/**/*",
+    "test/helpers/compiler/**/*",
+    "test/helpers/watch/**/*",
+    "test/helpers/webpack-cli/**/*"
+  ]
+}

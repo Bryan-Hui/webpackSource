@@ -1,0 +1,49 @@
+[
+	{
+		"mode": "minify",
+		"compress": {
+			"passes": 2,
+			"ecma": 2020
+		},
+		"mangle": true,
+		"ecma": 2020,
+		"maxGzip": 117,
+		"maps": [
+			"sideeffect",
+			"g9"
+		]
+	},
+	{
+		"mode": "minify",
+		"compress": false,
+		"mangle": false
+	},
+	{
+		"mode": "minify",
+		"compress": {
+			"defaults": false
+		},
+		"mangle": false
+	},
+	{
+		"mode": "minify",
+		"compress": {
+			"dead_code": false
+		},
+		"mangle": false
+	},
+	{
+		"mode": "minify",
+		"compress": {
+			"deadCode": false
+		},
+		"mangle": false
+	},
+	{
+		"mode": "minify",
+		"compress": {
+			"switches": false
+		},
+		"mangle": false
+	}
+]

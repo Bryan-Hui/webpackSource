@@ -1,0 +1,10 @@
+[
+	{
+		"relation": "second pass",
+		"contains": "return\"held\"",
+		"presets": [
+			"default"
+		],
+		"why": "The first pass folds the original direct calls and substitutes h with held. The next parse sees the remaining alias call as a direct call, folds it and removes the now-unused helper."
+	}
+]

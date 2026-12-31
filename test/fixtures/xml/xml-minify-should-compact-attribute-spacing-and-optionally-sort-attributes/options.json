@@ -1,0 +1,15 @@
+[
+	{
+		"mode": "minify",
+		"sortAttributes": true
+	},
+	{
+		"mode": "minify",
+		"renderEmbeddedSource": "builtin"
+	},
+	{
+		"mode": "minify",
+		"sortAttributes": true,
+		"renderEmbeddedSource": "builtin"
+	}
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "compress": {
+      "defaults": false,
+      "inline": true,
+      "reduce_vars": true,
+      "unused": true
+    },
+    "mangle": false,
+    "mode": "minify",
+    "behavior": true,
+    "maxGzip": 221
+  }
+]

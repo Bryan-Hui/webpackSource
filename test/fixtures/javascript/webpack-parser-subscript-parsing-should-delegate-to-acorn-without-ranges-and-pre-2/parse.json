@@ -1,0 +1,8 @@
+[
+	{
+		"entry": "parse",
+		"options": {
+			"ecmaVersion": 10
+		}
+	}
+]

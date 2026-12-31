@@ -1,0 +1,8 @@
+[
+	{
+		"relation": "idempotence",
+		"contains": "rename-only: r -> o",
+		"presets": ["default"],
+		"why": "The two removed catch wrappers change character frequencies. Remangling renames the log array without changing the compressed expression."
+	}
+]

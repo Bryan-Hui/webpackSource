@@ -1,0 +1,10 @@
+[
+	{
+		"mode": "minify",
+		"transforms": {
+			"normalizeListAttributes": false
+		},
+		"sortTokenLists": true,
+		"behavior": true
+	}
+]

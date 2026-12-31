@@ -1,0 +1,48 @@
+[
+	{
+		"mode": "minify",
+		"compress": {},
+		"mangle": {},
+		"keep_fnames": {
+			"regexp": "^foo$"
+		}
+	},
+	{
+		"mode": "minify",
+		"mangle": {}
+	},
+	{
+		"mode": "minify",
+		"visit": {
+			"types": [
+				"Identifier"
+			],
+			"fields": [
+				"name"
+			],
+			"exit": false
+		}
+	},
+	{
+		"visit": true
+	},
+	{
+		"visit": {
+			"types": [
+				"Identifier",
+				"FunctionExpression"
+			],
+			"fields": [
+				"name",
+				"parent"
+			],
+			"at": [
+				{
+					"type": "FunctionExpression",
+					"on": "exit",
+					"do": "stop"
+				}
+			]
+		}
+	}
+]

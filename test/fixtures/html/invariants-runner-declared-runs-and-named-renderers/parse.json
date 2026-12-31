@@ -1,0 +1,21 @@
+[
+	{
+		"options": {
+			"fragmentContext": "td",
+			"skip": {
+				"comments": true
+			}
+		}
+	},
+	{
+		"entry": "tokenize",
+		"options": {
+			"fragmentContext": "title",
+			"isForeign": true
+		},
+		"visit": true
+	},
+	{
+		"pos": 27
+	}
+]

@@ -1,0 +1,9 @@
+[
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"shortenSvgColors": true,
+		"sortAttributes": true,
+		"renderEmbeddedSource": "builtin"
+	}
+]

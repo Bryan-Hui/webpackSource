@@ -1,0 +1,9 @@
+[
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"shortenSvgNumbers": true,
+		"cleanupSvgStructure": true,
+		"sortAttributes": true
+	}
+]

@@ -1,0 +1,14 @@
+[
+	{
+		"mode": "minify",
+		"environment": {
+			"browsers": [
+				"chrome 50"
+			]
+		},
+		"transforms": {
+			"lowerUnsupported": false
+		},
+		"behavior": true
+	}
+]

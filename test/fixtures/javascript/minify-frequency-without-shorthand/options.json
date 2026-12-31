@@ -1,0 +1,30 @@
+[
+  {
+    "compress": {
+      "defaults": true,
+      "toplevel": true,
+      "passes": 10
+    },
+    "mangle": {
+      "reserved": [
+        "$"
+      ]
+    },
+    "mode": "minify",
+    "module": true,
+    "sourceType": "module",
+    "behavior": true
+  },
+  {
+    "mode": "minify",
+    "compress": {
+      "toplevel": true
+    },
+    "mangle": {
+      "reserved": [
+        "$"
+      ]
+    },
+    "maxGzip": 153
+  }
+]

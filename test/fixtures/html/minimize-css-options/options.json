@@ -1,0 +1,14 @@
+[
+	{
+		"mode": "minify",
+		"renderEmbeddedSource": {
+			"name": "builtin",
+			"options": {
+				"convertLengthUnits": true,
+				"convertApproximateColors": true,
+				"rewriteCustomProperties": true
+			}
+		},
+		"behavior": true
+	}
+]

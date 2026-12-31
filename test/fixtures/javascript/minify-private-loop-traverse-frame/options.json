@@ -1,0 +1,39 @@
+[
+  {
+    "compress": {
+      "defaults": false,
+      "collapse_vars": true,
+      "evaluate": true,
+      "inline": 3,
+      "join_vars": true,
+      "loops": true,
+      "reduce_vars": true,
+      "sequences": true,
+      "side_effects": true,
+      "unused": true
+    },
+    "mangle": false,
+    "mode": "minify",
+    "behavior": true,
+    "maxGzip": 145
+  },
+  {
+    "compress": {
+      "defaults": false,
+      "collapse_vars": true,
+      "evaluate": true,
+      "inline": 3,
+      "join_vars": true,
+      "loops": true,
+      "passes": 3,
+      "reduce_vars": true,
+      "sequences": true,
+      "side_effects": true,
+      "unused": true
+    },
+    "mangle": false,
+    "mode": "minify",
+    "behavior": true,
+    "maxGzip": 145
+  }
+]

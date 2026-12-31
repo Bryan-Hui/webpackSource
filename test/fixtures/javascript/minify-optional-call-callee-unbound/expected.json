@@ -1,0 +1,10 @@
+[
+	{
+		"relation": "idempotence",
+		"contains": "e=[],t={make:function(){return function(t){e.push(this===void 0,t)}},m",
+		"presets": [
+			"default"
+		],
+		"why": "known bug: a call inlined at the top level prints as a statement in parentheses of its own, which a second pass joins into the sequence"
+	}
+]

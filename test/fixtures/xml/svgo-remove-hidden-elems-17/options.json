@@ -1,0 +1,9 @@
+[
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"shortenSvgPathData": true,
+		"convertSvgShapes": true,
+		"cleanupSvgStructure": true
+	}
+]

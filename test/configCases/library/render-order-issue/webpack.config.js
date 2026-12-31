@@ -1,0 +1,55 @@
+"use strict";
+
+/** @import { Configuration, Compilation } from "../../../../types.d.ts" */
+/** @import { Source } from "webpack-sources" */
+
+/** @type {Configuration} */
+module.exports = {
+	mode: "production",
+	devtool: false,
+	optimization: {
+		minimize: false,
+		moduleIds: "named",
+		concatenateModules: true,
+		usedExports: true
+	},
+	entry: {
+		main: "./index.js",
+		entry: "./entry.js"
+	},
+	output: {
+		module: true,
+		clean: true,
+		filename: "[name].mjs",
+		library: {
+			type: "module"
+		}
+	},
+	externalsType: "module",
+	externals: ["externals0", "externals1"],
+	module: {
+		rules: [
+			{
+				test: /\.js$/,
+				loader: "./loader",
+				sideEffects: true
+			}
+		]
+	},
+	plugins: [
+		(compiler) => {
+			compiler.hooks.compilation.tap(
+				"testcase",
+				(/** @type {Compilation} */ compilation) => {
+					compilation.hooks.afterProcessAssets.tap(
+						"testcase",
+						(/** @type {Record<string, Source>} */ assets) => {
+							const source = assets["entry.mjs"].source();
+							expect(source).toMatchSnapshot();
+						}
+					);
+				}
+			);
+		}
+	]
+};

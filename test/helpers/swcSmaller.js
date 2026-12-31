@@ -1,0 +1,120 @@
+"use strict";
+
+// cspell:ignore argnames autowhatever chartjs concattenating cryptojs defun dont farg fargs firestore forof funarg hoofd instancesearch joda lvalues nonmatching outstatic redef syncfusion noinline assignement
+
+// What swc's minifier does that webpack's does not yet, each with the tests
+// whose output under their own options is bigger than swc's recorded one.
+// Biggest group first: retire a test once it is no longer bigger.
+
+/** @type {[string, string[]][]} */
+const SWC_SMALLER_BY_REASON = [
+	[
+		"real-world code, where no one transform above accounts for half the gap: several cut opposite ways, or the rival restructures the program too far for a token diff to attribute",
+		[
+			"swc minifier: fixture/next/feedback-3/579-dcac359116b2707c/input.js",
+			"swc minifier: fixture/next/octokit/static/chunks/357-72bd409f1472b1b8/input.js",
+			"swc minifier: fixture/projects/wmr/archive-1/chunks/.compat.2f7d9500/input.js",
+			"swc minifier: fixture/projects/next/.archive-4/polyfills-6437a4964f697e5b0b3e/input.js",
+			"swc minifier: fixture/issues/quagga2/1.4.2/1/input.js",
+			"swc minifier: fixture/issues/moment/1/input.js"
+		]
+	],
+	[
+		"webpack writes the same program in a spelling longer or compressing worse than swc's: `,` where swc keeps `;` between statements, operand order, `{0}` for an empty body",
+		["swc minifier: fixture/issues/react-autowhatever/1/input.js"]
+	],
+	[
+		"swc inlines a function into its call site, where terser keeps the call: one used once, a small one used a few times, or an IIFE unwrapped into statements",
+		[
+			"terser compress: issue-t292/no_flatten_with_var_colliding_with_arg_value_inner_scope",
+			"swc minifier: fixture/issues/2011/actual/input.js",
+			"swc minifier: fixture/issues/7241/input.js",
+			"swc minifier: fixture/next/33458/static/chunks/pages/spread-be872e60d968a0f7/input.js",
+			"swc minifier: fixture/next/46887/input.js"
+		]
+	],
+	[
+		"swc writes a variable's value at its one read and drops the variable, an alias of another binding or an assignment folded into its next read included",
+		[]
+	],
+	[
+		"swc goes further than webpack on what terser's `collapse_vars` tests cover",
+		[]
+	],
+	[
+		"swc goes further than webpack on what swc's `fixture/next` tests cover",
+		[]
+	],
+	[
+		"real-world code where most of the gap is swc's `t&&(…)` for `if(t)…` and `,` for `;`; webpack keeps the `if`, as `t&&e` for an `if` without `else` measured larger once gzipped, and prints this chunk 731 B gzip smaller than oxc",
+		[
+			"swc minifier: fixture/next/33265/static/chunks/d6e1aeb5-38a8d7ae57119c23/input.js"
+		]
+	],
+	["swc goes further than webpack on what terser's `evaluate` tests cover", []],
+	[
+		"swc goes further than webpack on what terser's `functions` tests cover",
+		[]
+	],
+	[
+		"swc replaces calls to the export helper with direct property assignments",
+		[]
+	],
+	[
+		"swc goes further than webpack on what terser's `hoist_props` tests cover",
+		[]
+	],
+	[
+		"swc unwraps an immediate call with two guarded returns as a nested conditional",
+		[]
+	],
+	["swc goes further than webpack on what terser's `arrow` tests cover", []],
+	[
+		"inlining: a function, a call in place or a single-use value written where it is used by one side and kept apart by the other",
+		[]
+	],
+	[
+		"mangled-name choice: the same program with other mangled names, or one name given to other bindings",
+		[]
+	],
+	[
+		"swc inlines an object factory and writes undefined values for missing arguments",
+		[]
+	],
+	[
+		"both outputs already remove the caller that supplies three arguments, so reading caller.arguments throws; swc also moves the named callee into its call and gzips one byte smaller",
+		["terser compress: issue-2719/warn"]
+	],
+	[
+		"swc prints a parameter for an `arguments` index read after one the call did not pass, whose getter on `Object.prototype` may delete that index; webpack keeps the read",
+		["swc minifier: fixture/issues/arguments-canonical-index/input.js"]
+	],
+	[
+		"swc extracts an unused class's instance computed keys without converting them to property keys; webpack keeps the class where those keys are not known primitives",
+		[]
+	],
+	[
+		"swc inlines a single-use parameterized predicate into a for-of guard; webpack keeps the helper to avoid gzip regressions from moving predicates into loops",
+		[]
+	],
+	[
+		"swc turns guarded assignments into short-circuit expressions that combine with following statements or returns; webpack keeps their if statements to avoid emitted-bundle gzip regressions from that rewrite",
+		["swc minifier: fixture/issues/firebase/dist/1/input.js"]
+	],
+	[
+		"a direct `eval` anywhere marks the global scope as reached by `eval`, so `new Error` keeps its `new` even where no `eval` can bind `Error`; `arguments.length!==2` stays strict, as reading an unwritten `arguments.length` as a number measured +2 B gzip on the 21 bundles",
+		[]
+	],
+	[
+		"webpack's shorter guards print 4 B raw less and gzip 1 to 3 B bigger on its own output before, in both; the edits of that round save 3.8 KB gzip over the packages",
+		["swc minifier: fixture/issues/2558/1/input.js"]
+	]
+];
+
+/** @type {Record<string, string>} */
+const SWC_SMALLER = {};
+for (const [reason, sources] of SWC_SMALLER_BY_REASON) {
+	for (const source of sources) SWC_SMALLER[source] = reason;
+}
+
+module.exports = SWC_SMALLER;

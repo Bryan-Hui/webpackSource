@@ -1,0 +1,34 @@
+[
+	{
+		"visit": {
+			"types": [
+				"Hash",
+				"Number",
+				"String",
+				"Ident"
+			],
+			"fields": [
+				"value",
+				"flag:id",
+				"flag:integer"
+			],
+			"exit": false
+		}
+	},
+	{
+		"visit": {
+			"types": [
+				"Hash",
+				"Number",
+				"String",
+				"Ident"
+			],
+			"fields": [
+				"value",
+				"range",
+				"flag:id",
+				"flag:integer"
+			]
+		}
+	}
+]

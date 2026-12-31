@@ -1,0 +1,10 @@
+[
+	{
+		"relation": "idempotence",
+		"contains": "rename-only",
+		"presets": [
+			"default"
+		],
+		"why": "known naming-only difference: removing the readonly scalar storage changes character frequency; only the catch binding and its one reference rename, while free names, properties, labels and the remaining syntax stay the same"
+	}
+]

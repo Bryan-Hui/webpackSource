@@ -1,0 +1,18 @@
+[
+	{
+		"mode": "minify",
+		"print": "processAsync",
+		"renderEmbeddedSource": {
+			"name": "answers",
+			"options": {
+				"css": "a<b{}",
+				"css/block-contents": "fill:\"a<b\""
+			},
+			"async": true
+		}
+	},
+	{
+		"mode": "minify",
+		"renderEmbeddedSource": "offers"
+	}
+]

@@ -1,0 +1,27 @@
+[
+	{
+		"mode": "minify",
+		"renderEmbeddedSource": {
+			"name": "builtin",
+			"options": {
+				"environment": {
+					"browsers": [
+						"chrome 100"
+					]
+				}
+			}
+		}
+	},
+	{
+		"mode": "minify",
+		"transforms": {
+			"normalizeAttributeQuotes": false
+		},
+		"renderEmbeddedSource": {
+			"name": "answers",
+			"options": {
+				"css": "content:\"'\""
+			}
+		}
+	}
+]

@@ -1,0 +1,62 @@
+[
+	{
+		"print": "xmlMinify",
+		"javascript": {
+			"compress": {
+				"drop_console": true
+			},
+			"mangle": false,
+			"format": {
+				"quote_style": 1
+			}
+		},
+		"css": {
+			"convertLengthUnits": true
+		}
+	},
+	{
+		"print": "xmlMinify",
+		"javascript": false
+	},
+	{
+		"print": "xmlMinify",
+		"javascript": {
+			"compress": {
+				"drop_console": true
+			},
+			"mangle": false
+		},
+		"renderEmbeddedSource": {
+			"name": "answers",
+			"options": {
+				"javascript/script": "kept()"
+			}
+		}
+	},
+	{
+		"print": "xmlMinify",
+		"renderEmbeddedSource": {
+			"name": "answers",
+			"options": {
+				"javascript": {
+					"code": "answered()",
+					"errors": []
+				}
+			}
+		}
+	},
+	{
+		"print": "xmlMinify",
+		"renderEmbeddedSource": {
+			"name": "answers",
+			"options": {
+				"javascript": {
+					"code": "answered()",
+					"errors": [
+						"failed"
+					]
+				}
+			}
+		}
+	}
+]

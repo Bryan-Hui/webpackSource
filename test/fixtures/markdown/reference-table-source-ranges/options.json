@@ -1,0 +1,33 @@
+[
+	{
+		"mode": "beautify",
+		"behavior": true
+	},
+	{
+		"mode": "minify",
+		"behavior": true
+	},
+	{
+		"mode": "copy",
+		"dialect": "gfm",
+		"visit": {
+			"types": [
+				"Link",
+				"InlineCode"
+			],
+			"fields": [
+				"source"
+			],
+			"exit": false,
+			"at": [
+				{
+					"type": "Link",
+					"do": "replaceText",
+					"args": [
+						"[changed](/next)"
+					]
+				}
+			]
+		}
+	}
+]

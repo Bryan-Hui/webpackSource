@@ -1,0 +1,21 @@
+[
+	{
+		"mode": "minify",
+		"declareCharset": true,
+		"transforms": {
+			"comments": "all",
+			"mergeLonghands": false,
+			"mergeRules": false,
+			"normalizeQuotes": false,
+			"reduceFunctions": false,
+			"removeDeadRules": false,
+			"reorderDeclarations": false,
+			"shortenColors": false,
+			"shortenMediaQueries": false,
+			"shortenNumbers": false,
+			"shortenSelectors": false,
+			"shortenValues": false
+		},
+		"behavior": true
+	}
+]

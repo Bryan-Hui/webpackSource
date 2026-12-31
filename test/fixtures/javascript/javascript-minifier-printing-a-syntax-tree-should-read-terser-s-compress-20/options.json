@@ -1,0 +1,22 @@
+[
+	{
+		"mode": "minify",
+		"compress": {
+			"global_defs": {
+				"V": 0
+			}
+		},
+		"mangle": false
+	},
+	{
+		"mode": "minify",
+		"compress": {
+			"global_defs": {
+				"V": {
+					"fixture": "negativeZero"
+				}
+			}
+		},
+		"mangle": false
+	}
+]

@@ -1,0 +1,10 @@
+[
+	{
+		"mode": "minify",
+		"removeImpliedTags": "all",
+		"behavior": true
+	},
+	{
+		"mode": "beautify"
+	}
+]

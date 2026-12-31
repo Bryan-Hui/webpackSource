@@ -1,0 +1,31 @@
+[
+	{
+		"mode": "minify",
+		"ecma": 2018,
+		"compress": {
+			"pure_getters": false,
+			"pure_conversions": false
+		},
+		"behavior": true
+	},
+	{
+		"mode": "minify",
+		"compress": {
+			"toplevel": true
+		},
+		"mangle": true,
+		"sourceType": "script",
+		"module": false,
+		"behavior": true
+	},
+	{
+		"mode": "minify",
+		"compress": {
+			"toplevel": true
+		},
+		"mangle": true,
+		"sourceType": "module",
+		"module": true,
+		"behavior": true
+	}
+]

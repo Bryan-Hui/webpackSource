@@ -1,0 +1,10 @@
+[
+	{
+		"relation": "idempotence",
+		"contains": "rename-only:",
+		"presets": [
+			"default"
+		],
+		"why": "Collapsing the aliases changes character frequencies; another mangling pass chooses different local names without changing other tokens."
+	}
+]

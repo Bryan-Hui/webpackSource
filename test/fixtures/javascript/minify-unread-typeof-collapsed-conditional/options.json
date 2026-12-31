@@ -1,0 +1,26 @@
+[
+  {
+    "compress": {
+      "passes": 2,
+      "ecma": 2020
+    },
+    "mangle": true,
+    "ecma": 2020,
+    "mode": "minify",
+    "behavior": true,
+    "maxGzip": 146
+  },
+  {
+    "mode": "minify",
+    "behavior": true,
+    "compress": {
+      "defaults": false,
+      "collapse_vars": true,
+      "sequences": true,
+      "side_effects": true,
+      "unused": true
+    },
+    "mangle": false,
+    "maxGzip": 146
+  }
+]

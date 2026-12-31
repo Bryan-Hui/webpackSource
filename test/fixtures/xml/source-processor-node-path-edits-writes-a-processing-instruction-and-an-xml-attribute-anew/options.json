@@ -1,0 +1,53 @@
+[
+	{
+		"xml": true,
+		"mode": "minify",
+		"visit": {
+			"types": [
+				"ProcessingInstruction"
+			],
+			"exit": false,
+			"fields": [
+				"name",
+				"value"
+			],
+			"at": [
+				{
+					"type": "ProcessingInstruction",
+					"do": "setName",
+					"args": [
+						"q"
+					]
+				},
+				{
+					"type": "ProcessingInstruction",
+					"do": "setValue",
+					"args": [
+						"new"
+					]
+				}
+			]
+		}
+	},
+	{
+		"mode": "minify",
+		"visit": {
+			"types": [
+				"Element"
+			],
+			"exit": false,
+			"at": [
+				{
+					"type": "Element",
+					"do": "setValue",
+					"args": [
+						"2&\"",
+						{
+							"node": "attributes:0"
+						}
+					]
+				}
+			]
+		}
+	}
+]

@@ -1,0 +1,40 @@
+[
+	{
+		"mode": "minify",
+		"nameCache": {
+			"props": {
+				"props": {
+					"$zFooBar": "x",
+					"$zBazQux": "o",
+					"$zOther": "p"
+				}
+			}
+		},
+		"compress": {},
+		"mangle": {
+			"cache": null,
+			"properties": {
+				"cache": {
+					"props": {}
+				}
+			}
+		}
+	},
+	{
+		"mode": "minify",
+		"nameCache": {
+			"props": {
+				"props": {
+					"$zFooBar": "x",
+					"$zBazQux": "o"
+				}
+			}
+		},
+		"compress": {},
+		"mangle": {
+			"cache": null,
+			"properties": {}
+		},
+		"behavior": true
+	}
+]

@@ -1,0 +1,18 @@
+[
+	{
+		"mode": "beautify",
+		"fragmentContext": "div"
+	},
+	{
+		"mode": "minify",
+		"fragmentContext": "div",
+		"behavior": true
+	},
+	{
+		"mode": "minify",
+		"transforms": {
+			"comments": true
+		},
+		"fragmentContext": "div"
+	}
+]

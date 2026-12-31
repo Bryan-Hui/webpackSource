@@ -1,0 +1,9 @@
+[
+	{
+		"mode": "minify",
+		"cleanupSvgStructure": true,
+		"transforms": {
+			"comments": "all"
+		}
+	}
+]

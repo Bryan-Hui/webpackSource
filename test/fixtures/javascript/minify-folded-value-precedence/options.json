@@ -1,0 +1,64 @@
+[
+	{
+		"mode": "minify",
+		"ecma": 2020,
+		"compress": {},
+		"mangle": false,
+		"behavior": true,
+		"module": true
+	},
+	{
+		"mode": "minify",
+		"ecma": 2020,
+		"compress": {},
+		"mangle": true,
+		"behavior": true,
+		"module": true
+	},
+	{
+		"mode": "minify",
+		"ecma": 2020,
+		"module": true,
+		"compress": {},
+		"mangle": false,
+		"format": {
+			"braces": true
+		},
+		"behavior": true
+	},
+	{
+		"mode": "minify",
+		"ecma": 2020,
+		"module": true,
+		"compress": {},
+		"mangle": false,
+		"format": {
+			"braces": true,
+			"ecma": 2020
+		},
+		"behavior": true
+	},
+	{
+		"mode": "minify",
+		"ecma": 2020,
+		"module": true,
+		"compress": {},
+		"mangle": true,
+		"format": {
+			"braces": true
+		},
+		"behavior": true
+	},
+	{
+		"mode": "minify",
+		"ecma": 2020,
+		"module": true,
+		"compress": {},
+		"mangle": true,
+		"format": {
+			"braces": true,
+			"ecma": 2020
+		},
+		"behavior": true
+	}
+]

@@ -1,0 +1,10 @@
+[
+	{
+		"mode": "minify",
+		"unusedSymbols": [
+			"gone",
+			"gone-in",
+			"--gone"
+		]
+	}
+]

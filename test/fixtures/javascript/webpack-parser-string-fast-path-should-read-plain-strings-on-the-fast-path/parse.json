@@ -1,0 +1,9 @@
+[
+	{
+		"entry": "parse",
+		"options": {
+			"ranges": false,
+			"locations": true
+		}
+	}
+]

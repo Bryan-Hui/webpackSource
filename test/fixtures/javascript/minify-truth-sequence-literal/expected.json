@@ -1,0 +1,10 @@
+[
+	{
+		"relation": "idempotence",
+		"contains": "rename-only:",
+		"presets": [
+			"default"
+		],
+		"why": "The first pass ranks identifier characters before compression; removing the loop changes emitted frequencies, so a mangling-only read chooses different names while preserving every non-name token."
+	}
+]

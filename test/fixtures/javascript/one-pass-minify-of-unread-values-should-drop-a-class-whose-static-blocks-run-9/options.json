@@ -1,0 +1,16 @@
+[
+	{
+		"mode": "minify",
+		"compress": {},
+		"mangle": false
+	},
+	{
+		"mode": "minify",
+		"sourceType": "module",
+		"compress": {},
+		"mangle": true,
+		"check": {
+			"fixture": "staticEffects"
+		}
+	}
+]

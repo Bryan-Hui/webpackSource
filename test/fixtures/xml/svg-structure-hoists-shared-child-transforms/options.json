@@ -1,0 +1,13 @@
+[
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"shortenSvgNumbers": true,
+		"cleanupSvgStructure": true
+	},
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"cleanupSvgStructure": true
+	}
+]

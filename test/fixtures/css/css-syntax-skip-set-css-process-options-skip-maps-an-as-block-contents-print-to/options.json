@@ -1,0 +1,13 @@
+[
+	{
+		"mode": "minify",
+		"as": "block-contents",
+		"source": "style",
+		"content": "color:  #ff0000"
+	},
+	{
+		"mode": "minify",
+		"as": "block-contents",
+		"map": true
+	}
+]

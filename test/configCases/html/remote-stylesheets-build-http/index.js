@@ -1,0 +1,12 @@
+const fs = require("fs");
+const path = require("path");
+
+it("should bundle remote stylesheets when HTTP builds are enabled", () => {
+	const html = fs.readFileSync(path.resolve(__dirname, "page.html"), "utf-8");
+	const sheet = fs.readFileSync(path.resolve(__dirname, "print.css"), "utf-8");
+	expect(fs.readFileSync(path.resolve(__dirname, "page.html"), "utf-8")).toMatchSnapshot();
+	expect(sheet).toMatchSnapshot();
+	expect(html).toContain('<link rel="stylesheet" href="print.css">');
+	expect(html).not.toContain("https://");
+	expect(sheet).toMatch(/body\s*\{\s*background:\s*(?:black|#000);?\s*\}/);
+});

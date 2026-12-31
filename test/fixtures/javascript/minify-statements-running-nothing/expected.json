@@ -1,0 +1,8 @@
+[
+  {
+    "relation": "idempotence",
+    "contains": "rename-only",
+    "presets": ["default"],
+    "why": "known bug: the `switch` is known to run nothing only as it prints, so its guard keeps `0`, which a second pass drops"
+  }
+]

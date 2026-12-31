@@ -1,0 +1,10 @@
+[
+	{
+		"relation": "idempotence",
+		"contains": "rename-only",
+		"presets": [
+			"default"
+		],
+		"why": "known bug: a class expression in a folded for initializer keeps grouping that the final initializer context no longer needs"
+	}
+]

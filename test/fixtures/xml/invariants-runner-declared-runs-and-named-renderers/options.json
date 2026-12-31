@@ -1,0 +1,42 @@
+[
+	{
+		"mode": "minify",
+		"renderEmbeddedSource": "offers"
+	},
+	{
+		"mode": "minify",
+		"transforms": {
+			"comments": {
+				"regexp": "keep"
+			}
+		}
+	},
+	{
+		"mode": "minify",
+		"print": "processAsync",
+		"renderEmbeddedSource": {
+			"name": "offers",
+			"async": true
+		}
+	},
+	{
+		"skip": {
+			"comments": true
+		},
+		"visit": true
+	},
+	{
+		"visit": {
+			"fields": [
+				"name"
+			],
+			"at": [
+				{
+					"type": "Element",
+					"name": "style",
+					"do": "skipChildren"
+				}
+			]
+		}
+	}
+]

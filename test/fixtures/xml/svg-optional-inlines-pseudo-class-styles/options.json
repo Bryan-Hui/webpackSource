@@ -1,0 +1,19 @@
+[
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"inlineSvgStyles": true,
+		"inlineSvgStylePseudoClasses": [
+			":hover",
+			"FOCUS"
+		]
+	},
+	{
+		"mode": "minify",
+		"collapseWhitespace": true,
+		"inlineSvgStyles": true,
+		"inlineSvgStylePseudoClasses": [
+			":hover"
+		]
+	}
+]
